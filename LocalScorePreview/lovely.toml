@@ -1,0 +1,16 @@
+[manifest]
+version = "1.0.0"
+dump_lua = false
+priority = 0
+
+[[patches]]
+[patches.copy]
+target = "main.lua"
+position = "append"
+sources = [
+  "lib/DVSimulate/Init.lua",
+  "lib/DVSimulate/Utils.lua",
+  "lib/DVSimulate/Engine.lua",
+  "lib/DVSimulate/Jokers/_Vanilla.lua",
+  "preview.lua",
+]
