@@ -1,25 +1,28 @@
-# 小丑牌预估得分 · Local Score Preview
+# Local Score Preview for Balatro
 
-选好手牌，左侧计分栏就会在筹码和倍率下方显示两行预估。**本次出牌得分**是所选手牌预计能拿到的分数，**出牌后总分**是加上这一手后，本回合预计达到的分数。
+**English** · [简体中文](README.zh-CN.md)
 
-截图里本回合已经拿了 16 分，这一手预计拿 9,590 分，出牌后总分就是 **9,606**。
+Select cards to see two estimates beneath the chips and multiplier on the left. **Hand score** shows how many points the selected hand is expected to add. **Total after play** shows the round score you would reach by playing it.
 
-![游戏截图，左侧显示本次出牌得分 9,590，出牌后总分 9,606](docs/score-preview.png)
+In the screenshot, the round already has 16 points. The selected hand adds an estimated 9,590, bringing the projected total to **9,606**.
 
-## 安装
+![Balatro's left panel with a hand score of 9,590 and a total after play of 9,606](docs/score-preview-en.png)
 
-适用于 Windows Steam 版《小丑牌》`1.0.1o-FULL`，使用 Lovely `0.10.0` 即可。
+## Installation
 
-1. 退出游戏。如果还没安装 Lovely，下载它的 Windows x86_64 压缩包。在 Steam 库里右键《小丑牌》，选择「管理 → 浏览本地文件」，把压缩包里的 `winmm.dll` 放到 `Balatro.exe` 旁边。[Lovely 官方下载](https://github.com/ethangreen-dev/lovely-injector/releases/tag/v0.10.0)
-2. 下载 `LocalScorePreview-1.0.0.zip`，将里面的整个 `LocalScorePreview` 文件夹解压到 `%APPDATA%\Balatro\Mods`。如果还没有 `Mods` 文件夹，先建一个。解压后应能找到 `%APPDATA%\Balatro\Mods\LocalScorePreview\lovely.toml`。[下载 Mod](https://github.com/Chester-chs/Balatro-LocalScorePreview/releases/download/v1.0.0/LocalScorePreview-1.0.0.zip)
-3. 从 Steam 启动游戏，进入一局并选牌。想隐藏 Lovely 的黑色日志窗口，可以在游戏「属性 → 通用 → 启动选项」中添加 `--disable-console`。
+Tested with the Windows Steam version of Balatro `1.0.1o-FULL` and Lovely `0.10.0`.
 
-## 游戏内表现
+1. Close Balatro. If you need Lovely, download its Windows x86_64 archive. In your Steam library, right-click Balatro and choose **Manage → Browse local files**. Place `winmm.dll` from the archive next to `Balatro.exe`. [Download Lovely](https://github.com/ethangreen-dev/lovely-injector/releases/tag/v0.10.0)
+2. Download the English package and extract its `LocalScorePreview` folder into `%APPDATA%\Balatro\Mods`. Create the `Mods` folder if needed. The resulting path should be `%APPDATA%\Balatro\Mods\LocalScorePreview\lovely.toml`. [Download the English package](https://github.com/Chester-chs/Balatro-LocalScorePreview/releases/download/v1.0.1/LocalScorePreview-1.0.1-en.zip)
+3. Launch the game from Steam, enter a run and select a hand. To hide Lovely’s log window, add `--disable-console` under **Properties → General → Launch Options** in Steam.
 
-- 两行数字随选牌更新。没有选牌或遇到盖着的牌时显示短横线。
-- 发牌和计分动画保持原速。Steam 成就沿用原版解锁规则。
-- 预估面向原版牌组和小丑牌，复杂组合的实际得分可能有差异。界面支持简体中文、繁体中文和英文。
+## In play
 
-## 源码与致谢
+- The estimates update as you select cards. Both rows show a dash when the selection is empty or a card is face down.
+- Dealing and scoring animations run at their usual speed. Steam achievements follow the base game’s unlock rules.
+- The simulator models vanilla cards and Jokers. Some combinations can score differently in play.
+- Install either package. They contain the same mod with installation notes in English or Chinese. The in-game labels follow Balatro’s language setting and support English, Simplified Chinese and Traditional Chinese.
 
-项目按 GPL-3.0 发布。左侧计分栏集成在 `LocalScorePreview/preview.lua`。计分引擎来自 Divvy C. 及其贡献者的 Balatro Simulation，采用 Wangy-szu 在 FinalScorePreview 中适配的版本。[Divvy 的计分引擎](https://github.com/DivvyCr/Balatro-Simulation) · [FinalScorePreview](https://github.com/Wangy-szu/FinalScorePreview) · [第三方声明](LocalScorePreview/THIRD_PARTY_NOTICES.md) · [许可证](LICENSE)
+## Source and credits
+
+Local Score Preview is licensed under GPL-3.0. The left-panel integration is in `LocalScorePreview/preview.lua`. The scoring engine comes from Divvy C. and the Balatro Simulation contributors, using Wangy-szu’s adaptation for FinalScorePreview. [Balatro Simulation](https://github.com/DivvyCr/Balatro-Simulation) · [FinalScorePreview](https://github.com/Wangy-szu/FinalScorePreview) · [Third-party notices](LocalScorePreview/THIRD_PARTY_NOTICES.md) · [License](LICENSE)

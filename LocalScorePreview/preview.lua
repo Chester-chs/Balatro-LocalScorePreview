@@ -17,7 +17,7 @@ if VERSION == '1.0.1o-FULL' then
     local function labels()
         if G.SETTINGS.language == 'zh_CN' then return '本次出牌得分', '出牌后总分' end
         if G.SETTINGS.language == 'zh_TW' then return '本次出牌得分', '出牌後總分' end
-        return 'Hand score', 'After play'
+        return 'Hand score', 'Total after play'
     end
 
     local function clear_preview()

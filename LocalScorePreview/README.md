@@ -12,3 +12,7 @@
 把整个 LocalScorePreview 文件夹放到 %APPDATA%\Balatro\Mods。如果尚未安装 Lovely，把官方 Windows 压缩包中的 winmm.dll 放到 Balatro.exe 所在目录，再启动游戏。
 
 计分采用 Divvy 的试算引擎，覆盖原版扑克牌和小丑牌。复杂组合仍可能与正式结算有差异。
+
+游戏内标签跟随《小丑牌》的语言设置。发牌和计分动画保持原速，Steam 成就沿用原版规则。
+
+[中文说明](https://github.com/Chester-chs/Balatro-LocalScorePreview/blob/main/README.zh-CN.md) · [English guide](https://github.com/Chester-chs/Balatro-LocalScorePreview#readme)
